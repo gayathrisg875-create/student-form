@@ -1,0 +1,79 @@
+
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #929abf, #764ba2);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: white;
+}
+
+h2{
+    margin-top: 30px;
+}
+
+form{
+    margin-top: 20px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+select{
+    padding: 8px;
+    width: 220px;
+    border-radius: 6px;
+    border: none;
+    margin: 8px 0;
+}
+
+.gender-group{
+    margin: 10px 0;
+}
+
+.gender-group input{
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+button{
+    padding: 8px 18px;
+    background-color: #5e35b1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #4527a0;
+}
+
+hr{
+    margin: 30px 0;
+}
+
+table{
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background: white;
+    color: black;
+}
+
+th{
+    background-color: #5e35b1;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: #f3e5f5;
+}
+
